@@ -65,3 +65,10 @@ It is closely related to Exchange Sort and should be considered a right-to-left 
 
 This project was created to explore algorithm design, sorting strategies, C programming, and time-complexity analysis.
 
+## Project Information
+
+- **Version:** 1.0.0
+- **Release date:** November 29, 2026
+- **Language:** C
+- **Author:** WeLove.Addy
+
